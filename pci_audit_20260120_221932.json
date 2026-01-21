@@ -1,0 +1,133 @@
+﻿{
+    "SystemInfo":  {
+                       "OSVersion":  "10.0.26200",
+                       "Hostname":  "DESKTOP-OOMFVS1",
+                       "Domain":  "WORKGROUP",
+                       "Architecture":  "64-bit",
+                       "LastBootTime":  "\/Date(1767336712500)\/",
+                       "OS":  "Microsoft Windows 11 Home Single Language"
+                   },
+    "AuditDate":  "2026-01-20 22:19:19",
+    "Checks":  [
+                   {
+                       "Details":  [
+                                       "Domain Profile: ON",
+                                       "Private Profile: ON",
+                                       "Public Profile: ON"
+                                   ],
+                       "Check":  "Firewall Status",
+                       "Requirement":  "1.2.1",
+                       "Recommendation":  "Firewall properly configured",
+                       "Category":  "Network Security Controls",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Details":  [
+                                       "Antivirus Enabled: True",
+                                       "Real-Time Protection: True",
+                                       "Behavior Monitor: True",
+                                       "IOAV Protection: True",
+                                       "Signature Last Updated: 01/20/2026 12:22:21"
+                                   ],
+                       "Check":  "Antivirus Status",
+                       "Requirement":  "5.2.1",
+                       "Recommendation":  "Anti-malware protection active and current",
+                       "Category":  "Anti-Malware Protection",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Details":  [
+                                       "Minimum password length: 0 (Required: \u003e=12)",
+                                       "Maximum password age: 42 days (Required: \u003c=90)",
+                                       "Minimum password age: 0 days",
+                                       "Password complexity: Disabled (Required: Enabled)"
+                                   ],
+                       "Check":  "Password Policy",
+                       "Requirement":  "8.3.6",
+                       "Recommendation":  "Set minimum password length to 12+ chars, max age to 90 days, and enable complexity",
+                       "Category":  "User Authentication",
+                       "Status":  "WARNING"
+                   },
+                   {
+                       "Details":  [
+                                       "Lockout threshold: 10 (Required: \u003c=10 attempts)",
+                                       "Lockout duration: 10 minutes (Required: \u003e=30 minutes)"
+                                   ],
+                       "Check":  "Account Lockout Policy",
+                       "Requirement":  "8.3.4",
+                       "Recommendation":  "Set lockout threshold to 10 attempts or fewer, lockout duration to 30+ minutes",
+                       "Category":  "User Authentication",
+                       "Status":  "FAIL"
+                   },
+                   {
+                       "Details":  [
+                                       "Total local user accounts: 5",
+                                       "Enabled accounts: 1",
+                                       "Disabled accounts: 4",
+                                       "Accounts never used: 4 - Review and remove if unnecessary",
+                                       "Administrator accounts: 2",
+                                       "Admin users:",
+                                       "  - DESKTOP-OOMFVS1\\Administrator",
+                                       "  - DESKTOP-OOMFVS1\\dcost",
+                                       "Guest account: Disabled (Good)"
+                                   ],
+                       "Check":  "User Account Inventory",
+                       "Requirement":  "7.2.1",
+                       "Recommendation":  "Review and limit user accounts, especially administrative privileges. Apply principle of least privilege.",
+                       "Category":  "Access Control",
+                       "Status":  "PASS"
+                   },
+                   {
+                       "Details":  [
+                                       "Recent updates installed: 4",
+                                       "Most recent update: 2026-01-14",
+                                       "Days since last update: 6",
+                                       "\nRecent updates:",
+                                       "  KB5074109 - Security Update - 2026-01-14",
+                                       "  KB5071142 - Update - 2025-12-10",
+                                       "  KB5066128 - Update - 2025-11-17",
+                                       "  KB5054156 - Update - 2025-11-17",
+                                       "Windows Update Service: Stopped"
+                                   ],
+                       "Check":  "Windows Updates",
+                       "Requirement":  "6.3.3",
+                       "Recommendation":  "Ensure critical security patches are installed within 30 days of release",
+                       "Category":  "System Updates",
+                       "Status":  "WARNING"
+                   },
+                   {
+                       "Details":  [
+                                       "Audit policies enabled: 20",
+                                       "  - Success and Failure: 4",
+                                       "  - Success only: 12",
+                                       "  - Failure only: 4",
+                                       "\nCritical audit categories status:",
+                                       "  [FAIL] Logon/Logoff : Not enabled",
+                                       "  [FAIL] Account Logon : Not enabled",
+                                       "  [PASS] Account Management : Enabled",
+                                       "  [PASS] Policy Change : Enabled",
+                                       "  [FAIL] Privilege Use : Not enabled",
+                                       "\nSecurity Event Log:",
+                                       "  Max Size: 20 MB",
+                                       "  Current Size: 0 MB"
+                                   ],
+                       "Check":  "Audit Logging Configuration",
+                       "Requirement":  "10.2.1",
+                       "Recommendation":  "Enable comprehensive audit logging for all critical security events",
+                       "Category":  "Logging and Monitoring",
+                       "Status":  "FAIL"
+                   },
+                   {
+                       "Details":  [
+                                       "User Account Control (UAC): Enabled",
+                                       "Remote Desktop: Disabled",
+                                       "SMBv1 Protocol: Disabled (Good)"
+                                   ],
+                       "Check":  "Security Settings",
+                       "Requirement":  "2.2.1",
+                       "Recommendation":  "Security settings appear properly configured",
+                       "Category":  "Secure Configuration",
+                       "Status":  "PASS"
+                   }
+               ]
+}
